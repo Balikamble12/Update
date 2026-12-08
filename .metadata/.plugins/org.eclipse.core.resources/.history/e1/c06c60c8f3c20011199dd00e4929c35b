@@ -1,0 +1,38 @@
+package practice;
+
+
+    abstract class pp{
+    	
+    	public abstract void display();
+    
+    	abstract void calculate(int a, int b);
+    	
+    }
+    
+    
+    
+    
+class child extends pp {
+	
+	public void display() {
+		System.out.println("display method implmented");
+	}
+		
+		public void calculate(int a, int b)
+		{System.out.println(a+b);
+		}
+		
+		public static void main(String[]args) {
+			
+			child obj= new child();
+			obj.display();
+			obj.calculate(10, 20);
+		}
+	}
+	
+
+
+
+	        
+	   
+

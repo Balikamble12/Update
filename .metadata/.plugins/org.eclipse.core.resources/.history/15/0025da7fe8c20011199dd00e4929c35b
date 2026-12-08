@@ -1,0 +1,46 @@
+package practice;
+
+import java.util.Arrays;
+
+public class pp {
+
+	public static int count=20;
+	
+	public void display() {
+		System.out.println("dislpayed method");
+	}
+		
+		public static void show() {
+			System.out.println("show method");
+		}
+		
+		public pp(){
+			System.out.println("consturctor run");
+			
+		}
+	}
+
+	class child extends pp{
+		
+		public void test() {
+			
+			super.display();
+			super.show();
+			super();
+			
+		}
+		
+		
+		public static void main(String[]args) {
+			
+			pp obj= new pp();
+			pp.show();
+			obj.display();
+		
+		
+		}}
+
+
+	        
+	   
+

@@ -1,0 +1,21 @@
+package practice;
+
+public class pp {
+
+	public static void main(String[] args) {
+//Sum of string digit:
+		
+		String []a= {"hi","zzz", "xyz", "hello", "Bmw", "volvo"};
+
+
+	     for(String str:a)  {
+	         String y="";
+	                 for(int i=str.length()-1; i>=0; i--)
+	                             {
+	                                y=y+str.charAt(i);         
+	                             }
+	                    System.out.println(y);  
+	     }
+	        
+	   
+		}}

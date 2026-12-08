@@ -1,0 +1,22 @@
+package practice;
+public class pp {
+
+    int age = 25;
+
+  
+    pp(){
+    System.out.println(this.age);
+    	
+    }
+
+    public static void main(String[] args) {
+
+        pp obj = new pp();
+       
+    }
+}
+
+
+	        
+	   
+

@@ -1,0 +1,42 @@
+package practice;
+
+public class pp {
+
+	public static void main(String[] args) {
+
+		// programme to write a reverse string
+
+		String name = "sulabha is great";
+		
+		String[] x = name.split(" ");
+		
+//		String ch = x[1] + " " + x[2];
+//
+//		System.out.print(x[0]+" ");
+//
+//		
+//		String[] str = ch.split(" ");
+//		
+//		for (String c : str) {
+//			String y = "";
+//			
+//			for (int i = c.length() - 1; i >= 0; i--) {
+//
+//				y = y + c.charAt(i);
+//			}
+//			System.out.print(y + "  "); 
+//		}
+		
+	String str=	x[x.length-1];
+	String y="";
+	for(int i=0;i<x.length-1;i++) {
+		System.out.print(x[i]+" ");
+	}
+	for (int i = str.length() - 1; i >= 0; i--) {
+	
+						y = y + str.charAt(i);
+					}
+					System.out.print(y + "  "); 				}
+	}
+
+}

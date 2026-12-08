@@ -1,0 +1,19 @@
+package practice;
+
+public class pp {
+ private int count=10;
+ 
+ public int getage() {
+	 return count;
+ }
+public void main(String[]args) {
+
+	pp obj= new pp();
+	System.out.println(obj.getage());
+}
+}
+	
+
+ 
+ 
+

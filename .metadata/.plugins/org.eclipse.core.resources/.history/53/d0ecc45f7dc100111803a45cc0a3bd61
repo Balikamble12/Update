@@ -1,0 +1,32 @@
+package practice;
+
+public class pp {
+
+	public static void main(String[] args) {
+
+		// programme to write a reverse string however keep first word as it is
+
+		String name = "sulabha is great";
+
+		String[] x= name.split(" ");
+	
+		
+String y= x[0] +" ";
+String m=x[1]+" "+x[2];
+String z[]= m.split(" ");	
+for(String c: z)	{
+     
+	String demo="";
+	
+	for(int i=c.length()-1; i>=0; i--)
+		{
+			demo=demo+demo.charAt(i);
+		}
+
+	System.out.println(demo);
+	}
+         
+
+	}
+	
+}

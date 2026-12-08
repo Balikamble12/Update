@@ -1,0 +1,41 @@
+package practice;
+
+public class pp {
+
+	public static void main(String[] args) {
+		
+		//programme to write a reverse string
+		
+		String name= "sulabha is great";
+		String[] x= name.split(" ");
+		//String ch= x[x.length-3];
+		
+		//System.out.println(ch);
+	
+        // Take "is" and "great" and store together
+        String ch = x[1] + " " + x[2];
+
+        System.out.println(x[0]);
+        
+        String y="";
+        
+        for(int i=ch.length()-1;i>=0;i--) {
+        	
+        	y=y+ch.charAt(i);
+        }
+        System.out.print(y+" ");  // Output: is great
+    
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+
+}

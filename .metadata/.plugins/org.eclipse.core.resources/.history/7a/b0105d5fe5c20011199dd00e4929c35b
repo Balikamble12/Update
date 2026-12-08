@@ -1,0 +1,44 @@
+package practice;
+
+import java.util.Arrays;
+
+public class pp {
+
+	public static int count=20;
+	
+	static {
+		
+		count=10;
+		System.out.println("Static block "+count);
+	}
+	
+	public static void login_application() {
+		
+		count =30;
+		System.out.println("static method "+count);
+	}
+	
+	void show() {
+		count=25;
+		System.out.println("non static method "+count);
+	}
+	
+	pp(){
+		
+		count=30;
+		System.out.println("constructor run "+count);
+		
+	}
+	
+	public static void main(String[]args) {
+		
+		pp obj= new pp();
+		obj.show();
+		pp.login_application();
+		
+	}
+}
+
+	        
+	   
+

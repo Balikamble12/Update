@@ -1,0 +1,27 @@
+package practice;
+
+public class pp {
+	 private int count;
+	 
+	 public void setcount(int count) {
+		 
+		 this.count= count;
+		 
+	 }
+	 
+	 public int getage() {
+		 return count;
+	 }
+	public static void main(String[]args) {
+
+		pp obj= new pp();
+		obj.setcount(25);
+		System.out.println(obj.getage());
+		
+	}
+	}
+	
+
+ 
+ 
+

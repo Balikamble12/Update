@@ -1,0 +1,39 @@
+package practice;
+
+public class pp {
+  int count=1;
+  
+	public void setdemo() {
+		System.out.println("demo method executed");
+	}
+	
+	public void getcount() {
+		
+	System.out.println(this.count);
+	
+	}
+}
+	class child extends pp{
+		public void test() {
+			
+			setdemo();
+		}
+		public void show(){
+			System.out.println("child class show method executed");
+			
+		}
+		
+		public static void main(String[]args) {
+			
+			child obj= new child();
+			obj.getcount();
+			obj.test();
+			obj.show();
+			
+		}
+	}
+	
+ 
+ 
+ 
+

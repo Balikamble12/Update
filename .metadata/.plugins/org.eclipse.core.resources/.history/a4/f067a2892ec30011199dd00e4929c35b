@@ -1,0 +1,28 @@
+package practice;
+
+public class pp {
+	 
+
+int a=20;
+	int b;
+	public  void demo()  {
+	System.out.println(this.a);
+		
+}
+ 
+	public void test() {
+		
+		System.out.println("sulabha");
+		this.demo();
+	}
+	 
+	 public static void main(String[]args)
+	 {
+		pp obj= new pp();
+		obj.demo();
+		
+	 }
+ }
+ 
+ 
+

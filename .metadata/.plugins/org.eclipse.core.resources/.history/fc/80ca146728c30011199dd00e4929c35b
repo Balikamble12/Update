@@ -1,0 +1,25 @@
+package practice;
+
+public class pp {
+	 private static int count;
+	 
+	public static int setcount(int x)
+	{
+		return x;
+	}
+	
+	public static int getcount() {
+		return count;
+	}
+	
+	public static void main(String[]args) {
+		
+		;
+		System.out.println(pp.setcount(40));
+	}
+	}
+	
+
+ 
+ 
+

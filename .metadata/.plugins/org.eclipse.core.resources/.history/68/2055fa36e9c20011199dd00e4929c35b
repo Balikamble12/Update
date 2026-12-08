@@ -1,0 +1,32 @@
+package practice;
+
+import java.util.Arrays;
+
+public class pp {
+
+	
+	
+	public void demo() {
+		System.out.println("nomral method");}
+		
+		public void childmethod() {
+			
+			this.demo();
+			
+			System.out.println("child method run");
+		}
+		
+	
+
+	public static void main(String[]args) {
+		
+		pp obj= new pp();
+		obj.demo();
+	}
+	
+		}
+
+
+	        
+	   
+

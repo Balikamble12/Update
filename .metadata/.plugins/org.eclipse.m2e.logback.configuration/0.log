@@ -1,0 +1,515 @@
+2026-09-28 21:10:06,071 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-09-28 21:12:27,615 [Worker-2: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-09-28 21:17:33,073 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-10-05 21:26:32,603 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-10-05 21:27:46,270 [Worker-17: Creating project "practice"] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: practice:practice:0.0.1-SNAPSHOT @ D:\Automation\Sulbha_cucumber\practice\pom.xml.
+2026-10-05 21:27:47,754 [Worker-17: Creating project "practice"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /practice/src/main/java
+2026-10-05 21:27:47,757 [Worker-17: Creating project "practice"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /practice/src/main/resources
+2026-10-05 21:27:47,758 [Worker-17: Creating project "practice"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /practice/src/test/java
+2026-10-05 21:27:47,758 [Worker-17: Creating project "practice"] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /practice/src/test/resources
+2026-10-05 21:27:49,975 [Worker-19: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:27:49,984 [Worker-19: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:27:49,987 [Worker-19: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:27:49,988 [Worker-19: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:28:09,787 [Worker-10: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:28:09,791 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:28:09,794 [Worker-10: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:28:09,795 [Worker-10: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:28:10,862 [Worker-2: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:28:10,864 [Worker-2: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:28:10,866 [Worker-2: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:28:10,867 [Worker-2: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:33:04,811 [Worker-12: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:33:04,812 [Worker-12: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:33:04,815 [Worker-12: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:33:04,816 [Worker-12: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:33:16,202 [Worker-2: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:33:16,204 [Worker-2: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:33:16,206 [Worker-2: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:33:16,207 [Worker-2: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:33:41,264 [Worker-10: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:33:41,265 [Worker-10: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:33:41,267 [Worker-10: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:33:41,268 [Worker-10: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:36:40,343 [Worker-10: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:36:40,345 [Worker-10: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:36:40,347 [Worker-10: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:36:40,348 [Worker-10: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:36:57,041 [Worker-1: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:36:57,043 [Worker-1: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-05 21:36:57,046 [Worker-1: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-05 21:36:57,048 [Worker-1: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 08:35:33,297 [Worker-3: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-10-06 10:26:36,864 [Worker-23: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 10:26:36,872 [Worker-23: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 10:26:36,875 [Worker-23: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 10:26:36,877 [Worker-23: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 10:27:57,898 [Worker-25: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 10:27:57,905 [Worker-25: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 10:27:57,908 [Worker-25: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 10:27:57,909 [Worker-25: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:14:51,475 [Worker-22: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:14:51,476 [Worker-22: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:14:51,479 [Worker-22: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:14:51,480 [Worker-22: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:17:49,820 [Worker-32: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:17:49,822 [Worker-32: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:17:49,824 [Worker-32: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:17:49,825 [Worker-32: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:18:59,242 [Worker-34: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:18:59,244 [Worker-34: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:18:59,246 [Worker-34: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:18:59,247 [Worker-34: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:25:53,803 [Worker-39: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:25:53,804 [Worker-39: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:25:53,805 [Worker-39: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:25:53,806 [Worker-39: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:26:15,047 [Worker-38: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:26:15,048 [Worker-38: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:26:15,049 [Worker-38: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:26:15,050 [Worker-38: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:26:51,211 [Worker-32: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:26:51,212 [Worker-32: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:26:51,215 [Worker-32: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:26:51,216 [Worker-32: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:27:08,301 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:27:08,302 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:27:08,304 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:27:08,305 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:27:39,749 [Worker-39: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:27:39,750 [Worker-39: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:27:39,752 [Worker-39: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:27:39,752 [Worker-39: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:30:59,163 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:30:59,165 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:30:59,166 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:30:59,166 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:32:06,433 [Worker-38: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:32:06,434 [Worker-38: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:32:06,435 [Worker-38: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:32:06,435 [Worker-38: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:33:29,629 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:33:29,630 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:33:29,631 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:33:29,632 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:33:32,836 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:33:32,838 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:33:32,839 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:33:32,840 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:36:45,491 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:36:45,492 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:36:45,493 [Worker-40: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:36:45,493 [Worker-40: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:36:56,040 [Worker-41: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:36:56,041 [Worker-41: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:36:56,044 [Worker-41: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:36:56,045 [Worker-41: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:37:09,901 [Worker-45: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:37:09,902 [Worker-45: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:37:09,903 [Worker-45: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:37:09,904 [Worker-45: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:38:23,889 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:38:23,892 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:38:23,893 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:38:23,894 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:38:42,130 [Worker-41: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:38:42,131 [Worker-41: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:38:42,132 [Worker-41: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:38:42,132 [Worker-41: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:39:01,911 [Worker-41: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:39:01,912 [Worker-41: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:39:01,913 [Worker-41: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:39:01,914 [Worker-41: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:39:12,458 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:39:12,459 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:39:12,459 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:39:12,460 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:39:23,807 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:39:23,807 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:39:23,808 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:39:23,809 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:39:49,513 [Worker-38: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:39:49,513 [Worker-38: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:39:49,514 [Worker-38: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:39:49,516 [Worker-38: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:40:00,936 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:40:00,937 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:40:00,938 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:40:00,939 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:51:04,851 [Worker-48: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:51:04,852 [Worker-48: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:51:04,853 [Worker-48: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:51:04,854 [Worker-48: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:51:17,050 [Worker-47: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:51:17,051 [Worker-47: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:51:17,052 [Worker-47: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:51:17,052 [Worker-47: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:51:24,449 [Worker-46: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:51:24,450 [Worker-46: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:51:24,451 [Worker-46: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:51:24,451 [Worker-46: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:52:29,005 [Worker-47: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:52:29,006 [Worker-47: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:52:29,007 [Worker-47: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:52:29,008 [Worker-47: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:52:39,478 [Worker-48: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:52:39,479 [Worker-48: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:52:39,480 [Worker-48: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:52:39,481 [Worker-48: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:52:55,988 [Worker-45: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:52:55,989 [Worker-45: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 15:52:55,990 [Worker-45: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 15:52:55,990 [Worker-45: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:24:04,956 [Worker-45: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:24:04,958 [Worker-45: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:24:04,959 [Worker-45: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:24:04,960 [Worker-45: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:24:21,344 [Worker-55: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:24:21,345 [Worker-55: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:24:21,348 [Worker-55: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:24:21,350 [Worker-55: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:27:15,009 [Worker-54: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:27:15,012 [Worker-54: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:27:15,014 [Worker-54: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:27:15,015 [Worker-54: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:35:02,670 [Worker-57: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:35:02,671 [Worker-57: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:35:02,673 [Worker-57: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:35:02,674 [Worker-57: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:40:53,047 [Worker-53: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:40:53,048 [Worker-53: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:40:53,049 [Worker-53: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:40:53,049 [Worker-53: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:41:05,100 [Worker-69: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:41:05,102 [Worker-69: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:41:05,103 [Worker-69: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:41:05,104 [Worker-69: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:41:41,452 [Worker-68: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:41:41,453 [Worker-68: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:41:41,455 [Worker-68: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:41:41,456 [Worker-68: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:45:03,211 [Worker-70: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:45:03,214 [Worker-70: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 16:45:03,215 [Worker-70: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 16:45:03,216 [Worker-70: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:00:15,642 [Worker-75: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:00:15,644 [Worker-75: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:00:15,645 [Worker-75: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:00:15,647 [Worker-75: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:00:48,985 [Worker-68: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:00:48,987 [Worker-68: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:00:48,989 [Worker-68: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:00:48,990 [Worker-68: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:00:56,042 [Worker-73: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:00:56,043 [Worker-73: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:00:56,045 [Worker-73: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:00:56,046 [Worker-73: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:18:51,215 [Worker-79: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:18:51,217 [Worker-79: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:18:51,218 [Worker-79: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:18:51,220 [Worker-79: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:19:37,566 [Worker-81: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:19:37,567 [Worker-81: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:19:37,569 [Worker-81: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:19:37,569 [Worker-81: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:24:39,791 [Worker-84: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:24:39,792 [Worker-84: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:24:39,793 [Worker-84: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:24:39,794 [Worker-84: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:26:53,034 [Worker-86: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:26:53,035 [Worker-86: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:26:53,037 [Worker-86: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:26:53,038 [Worker-86: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:28:33,576 [Worker-80: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:28:33,578 [Worker-80: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:28:33,579 [Worker-80: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:28:33,580 [Worker-80: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:29:24,730 [Worker-87: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:29:24,732 [Worker-87: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:29:24,733 [Worker-87: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:29:24,734 [Worker-87: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:34:46,918 [Worker-90: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:34:46,919 [Worker-90: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:34:46,921 [Worker-90: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:34:46,922 [Worker-90: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:57:12,303 [Worker-99: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:57:12,305 [Worker-99: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:57:12,307 [Worker-99: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:57:12,311 [Worker-99: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:57:34,000 [Worker-96: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:57:34,002 [Worker-96: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:57:34,003 [Worker-96: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:57:34,004 [Worker-96: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:57:51,087 [Worker-96: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:57:51,089 [Worker-96: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:57:51,090 [Worker-96: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:57:51,092 [Worker-96: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:58:58,434 [Worker-100: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:58:58,437 [Worker-100: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-06 17:58:58,438 [Worker-100: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-06 17:58:58,439 [Worker-100: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 08:20:32,196 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-10-07 08:20:33,258 [Worker-0: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Updating Gradle version information cache failed. Using outdated cache.
+2026-10-07 08:25:24,854 [Worker-8: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 08:25:24,858 [Worker-8: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 08:25:24,860 [Worker-8: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 08:25:24,862 [Worker-8: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:11:54,835 [Worker-3: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:11:54,843 [Worker-3: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:11:54,846 [Worker-3: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:11:54,847 [Worker-3: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:12:15,854 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is out-of-date. Trying to update.
+2026-10-07 20:12:18,756 [Worker-4: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:12:18,764 [Worker-4: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:12:18,768 [Worker-4: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:12:18,769 [Worker-4: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:13:41,246 [Worker-15: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:13:41,248 [Worker-15: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:13:41,250 [Worker-15: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:13:41,251 [Worker-15: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:14:00,612 [Worker-18: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:14:00,613 [Worker-18: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:14:00,615 [Worker-18: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:14:00,616 [Worker-18: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:14:45,144 [Worker-9: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:14:45,146 [Worker-9: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-07 20:14:45,147 [Worker-9: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-07 20:14:45,149 [Worker-9: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 08:08:15,087 [Worker-24: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-10-08 08:08:18,793 [Worker-24: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 08:08:18,814 [Worker-24: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 08:08:18,817 [Worker-24: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 08:08:18,818 [Worker-24: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 08:30:38,794 [Worker-27: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 08:30:38,801 [Worker-27: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 08:30:38,805 [Worker-27: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 08:30:38,807 [Worker-27: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 10:20:50,165 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 10:20:50,168 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 10:20:50,169 [Worker-44: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 10:20:50,169 [Worker-44: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 10:44:52,070 [Worker-48: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 10:44:52,073 [Worker-48: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 10:44:52,074 [Worker-48: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 10:44:52,075 [Worker-48: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 10:45:38,125 [Worker-51: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 10:45:38,127 [Worker-51: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 10:45:38,129 [Worker-51: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 10:45:38,131 [Worker-51: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 11:40:19,244 [Worker-36: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 11:40:19,246 [Worker-36: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 11:40:19,248 [Worker-36: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 11:40:19,250 [Worker-36: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 11:43:06,980 [Worker-36: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 11:43:06,983 [Worker-36: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 11:43:06,985 [Worker-36: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 11:43:06,987 [Worker-36: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 11:43:53,723 [Worker-56: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 11:43:53,725 [Worker-56: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 11:43:53,729 [Worker-56: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 11:43:53,730 [Worker-56: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 11:44:52,675 [Worker-55: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 11:44:52,676 [Worker-55: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 11:44:52,679 [Worker-55: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 11:44:52,680 [Worker-55: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:26:22,962 [Worker-54: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:26:22,963 [Worker-54: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:26:22,964 [Worker-54: Building] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:26:22,964 [Worker-54: Building] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:48:45,890 [Worker-61: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:48:45,891 [Worker-61: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:48:45,893 [Worker-61: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:48:45,894 [Worker-61: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:49:00,744 [Worker-67: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:49:00,746 [Worker-67: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:49:00,749 [Worker-67: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:49:00,750 [Worker-67: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:51:53,134 [Worker-70: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:51:53,136 [Worker-70: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:51:53,138 [Worker-70: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:51:53,140 [Worker-70: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:52:22,528 [Worker-72: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:52:22,530 [Worker-72: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:52:22,532 [Worker-72: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:52:22,532 [Worker-72: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:52:56,214 [Worker-72: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:52:56,216 [Worker-72: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:52:56,218 [Worker-72: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:52:56,220 [Worker-72: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:53:53,101 [Worker-66: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:53:53,102 [Worker-66: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:53:53,108 [Worker-66: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:53:53,109 [Worker-66: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:59:57,207 [Worker-61: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:59:57,209 [Worker-61: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 12:59:57,211 [Worker-61: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 12:59:57,211 [Worker-61: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:06:08,921 [Worker-90: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:06:08,923 [Worker-90: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:06:08,925 [Worker-90: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:06:08,926 [Worker-90: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:09:32,022 [Worker-90: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:09:32,023 [Worker-90: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:09:32,024 [Worker-90: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:09:32,025 [Worker-90: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:11:44,310 [Worker-97: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:11:44,311 [Worker-97: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:11:44,312 [Worker-97: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:11:44,314 [Worker-97: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:36:29,038 [Worker-106: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:36:29,039 [Worker-106: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:36:29,042 [Worker-106: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:36:29,042 [Worker-106: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:36:47,685 [Worker-105: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:36:47,687 [Worker-105: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:36:47,688 [Worker-105: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:36:47,690 [Worker-105: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:39:43,469 [Worker-103: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:39:43,472 [Worker-103: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:39:43,473 [Worker-103: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:39:43,474 [Worker-103: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:44:38,501 [Worker-109: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:44:38,503 [Worker-109: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 14:44:38,504 [Worker-109: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 14:44:38,505 [Worker-109: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 16:12:20,796 [Worker-122: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 16:12:20,798 [Worker-122: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 16:12:20,800 [Worker-122: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 16:12:20,802 [Worker-122: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 16:12:44,242 [Worker-124: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 16:12:44,244 [Worker-124: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 16:12:44,246 [Worker-124: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 16:12:44,247 [Worker-124: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 16:27:34,719 [Worker-122: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 16:27:34,720 [Worker-122: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 16:27:34,722 [Worker-122: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 16:27:34,723 [Worker-122: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 16:41:45,589 [Worker-131: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 16:41:45,590 [Worker-131: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 16:41:45,592 [Worker-131: Launching pp] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 16:41:45,593 [Worker-131: Launching pp] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 17:55:58,229 [Worker-118: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 17:55:58,231 [Worker-118: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 17:55:58,233 [Worker-118: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 17:55:58,234 [Worker-118: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 17:56:20,922 [Worker-152: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 17:56:20,923 [Worker-152: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 17:56:20,925 [Worker-152: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 17:56:20,927 [Worker-152: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:32:15,325 [Worker-159: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:32:15,327 [Worker-159: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:32:15,329 [Worker-159: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:32:15,330 [Worker-159: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:36:36,749 [Worker-161: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:36:36,750 [Worker-161: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:36:36,752 [Worker-161: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:36:36,755 [Worker-161: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:38:09,990 [Worker-159: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:38:09,991 [Worker-159: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:38:09,993 [Worker-159: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:38:09,994 [Worker-159: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:48:33,506 [Worker-173: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:48:33,508 [Worker-173: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:48:33,510 [Worker-173: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:48:33,512 [Worker-173: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:48:43,764 [Worker-175: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:48:43,765 [Worker-175: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:48:43,768 [Worker-175: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:48:43,770 [Worker-175: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:50:39,775 [Worker-175: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:50:39,777 [Worker-175: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:50:39,780 [Worker-175: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:50:39,782 [Worker-175: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:54:21,430 [Worker-172: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:54:21,431 [Worker-172: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:54:21,432 [Worker-172: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:54:21,433 [Worker-172: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:55:56,231 [Worker-175: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:55:56,233 [Worker-175: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:55:56,234 [Worker-175: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:55:56,235 [Worker-175: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:58:01,256 [Worker-172: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:58:01,257 [Worker-172: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 18:58:01,259 [Worker-172: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 18:58:01,260 [Worker-172: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 19:00:52,198 [Worker-175: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 19:00:52,199 [Worker-175: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 19:00:52,201 [Worker-175: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 19:00:52,202 [Worker-175: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:00:25,610 [Worker-188: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:00:25,613 [Worker-188: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:00:25,614 [Worker-188: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:00:25,624 [Worker-188: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:23:44,772 [Worker-189: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:23:44,774 [Worker-189: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:23:44,776 [Worker-189: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:23:44,777 [Worker-189: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:26:12,098 [Worker-193: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:26:12,100 [Worker-193: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:26:12,102 [Worker-193: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:26:12,104 [Worker-193: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:26:28,152 [Worker-189: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:26:28,153 [Worker-189: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:26:28,156 [Worker-189: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:26:28,157 [Worker-189: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:39:10,765 [Worker-202: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:39:10,766 [Worker-202: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:39:10,768 [Worker-202: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:39:10,769 [Worker-202: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:44:36,600 [Worker-201: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:44:36,602 [Worker-201: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:44:36,604 [Worker-201: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:44:36,606 [Worker-201: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:48:38,639 [Worker-203: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:48:38,641 [Worker-203: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:48:38,642 [Worker-203: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:48:38,643 [Worker-203: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:48:55,003 [Worker-206: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:48:55,004 [Worker-206: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:48:55,008 [Worker-206: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:48:55,010 [Worker-206: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:49:44,820 [Worker-207: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:49:44,822 [Worker-207: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:49:44,826 [Worker-207: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:49:44,827 [Worker-207: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:51:05,743 [Worker-203: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:51:05,745 [Worker-203: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:51:05,746 [Worker-203: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:51:05,751 [Worker-203: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:51:36,725 [Worker-202: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:51:36,726 [Worker-202: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:51:36,727 [Worker-202: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:51:36,729 [Worker-202: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:52:08,800 [Worker-202: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:52:08,801 [Worker-202: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:52:08,803 [Worker-202: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:52:08,803 [Worker-202: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:54:47,251 [Worker-202: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:54:47,252 [Worker-202: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 20:54:47,254 [Worker-202: Launching pp (1)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 20:54:47,255 [Worker-202: Launching pp (1)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:07:55,486 [Worker-214: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:07:55,488 [Worker-214: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:07:55,489 [Worker-214: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:07:55,490 [Worker-214: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:09:51,131 [Worker-210: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:09:51,134 [Worker-210: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:09:51,136 [Worker-210: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:09:51,137 [Worker-210: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:10:07,145 [Worker-203: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:10:07,147 [Worker-203: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:10:07,149 [Worker-203: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:10:07,151 [Worker-203: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:16:21,663 [Worker-217: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:16:21,664 [Worker-217: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:16:21,666 [Worker-217: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:16:21,667 [Worker-217: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:17:32,975 [Worker-216: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:17:32,976 [Worker-216: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:17:32,978 [Worker-216: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:17:32,979 [Worker-216: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:19:20,256 [Worker-220: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:19:20,257 [Worker-220: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-08 21:19:20,258 [Worker-220: Launching pp (2)] WARN  o.e.m.c.i.embedder.EclipseLogger - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
+2026-10-08 21:19:20,259 [Worker-220: Launching pp (2)] INFO  o.e.m.c.i.embedder.EclipseLogger - Copying 0 resource
+2026-10-11 13:25:54,517 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.

@@ -1,0 +1,33 @@
+package practice;
+
+public class pp {
+
+	public static void main(String[] args) {
+		
+		//programme to write a reverse string
+		
+		String name= "sulabha is great";
+		
+		String y="";
+		
+		for(int i=name.length()-1; i>=0; i--)
+		{
+			y=y+name.charAt(i)+"";
+		}
+		
+		System.out.println(y);
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+		
+	}
+
+}

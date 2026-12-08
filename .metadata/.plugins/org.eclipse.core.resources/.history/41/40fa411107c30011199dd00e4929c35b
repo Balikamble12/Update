@@ -1,0 +1,24 @@
+package practice;
+
+public class pp {
+ private int count;
+ 
+ public void setage(int count) {
+	 this.count =count;
+			 
+ }
+ public int getcount() {
+	 return count;
+ }
+ 
+ 
+ 
+ public static void  main (String[]args) {
+	 pp obj= new pp();
+	 obj.setage(20);
+	 System.out.println(obj.getcount());
+ }
+ }
+ 
+ 
+

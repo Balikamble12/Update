@@ -1,0 +1,29 @@
+package practice;
+
+import java.util.Arrays;
+
+public class pp {
+
+	int age;
+	
+	pp(int age){
+		this.age=age;
+	}
+	
+	public void demo() {
+		System.out.println(age);
+		
+	
+}
+	public static void main(String[]args) {
+		
+		pp obj= new pp(20);
+		obj.demo();
+	}
+	
+		}
+
+
+	        
+	   
+

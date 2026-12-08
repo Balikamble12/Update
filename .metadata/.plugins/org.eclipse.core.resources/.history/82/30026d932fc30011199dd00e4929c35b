@@ -1,0 +1,38 @@
+package practice;
+
+public class pp {
+	 
+
+int a=20;
+	int b;
+	public  void demo()  {
+	System.out.println(this.a);
+		
+}
+ 
+	public void test() {
+		
+		System.out.println("sulabha");
+		this.demo();}
+		
+		pp(){
+			this(10);
+			System.out.println("1st constructor run");
+			
+		}
+		pp(int a){
+			System.out.println("another constructor");
+			
+		}
+	
+	 
+	 public static void main(String[]args)
+	 {
+		pp obj= new pp();
+		obj.demo();
+		obj.test();
+	 }
+ }
+ 
+ 
+

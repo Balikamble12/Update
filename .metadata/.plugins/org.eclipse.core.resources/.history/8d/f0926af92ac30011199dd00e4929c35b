@@ -1,0 +1,29 @@
+package practice;
+
+public class pp {
+	 
+	
+	public  void demo( int a) {
+		
+		System.out.println("parent");
+	}
+	
+	
+}
+ class child extends pp{
+	 
+	 
+	 public void demo(int a) {
+		 System.out.println("child"); 
+		 
+	 }
+	 public static void main(String[]args)
+	 {
+		 child obj= new child();
+		 obj.demo(10);
+		
+	 }
+ }
+ 
+ 
+
